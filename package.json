@@ -1,0 +1,19 @@
+{
+  "name": "zenfs-test",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "~5.8.3",
+    "vite": "^7.0.4"
+  },
+  "dependencies": {
+    "@zenfs/core": "^2.3.6",
+    "@zenfs/dom": "^1.2.1"
+  }
+}
